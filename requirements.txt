@@ -1,0 +1,12 @@
+# DIFD reproduction — public-asset self-contained build.
+# Tested target: Python 3.10+, CUDA 11.8/12.x. CPU also runs (slow).
+#
+# Install torch matching your CUDA from https://pytorch.org first if needed,
+# then: pip install -r requirements.txt
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+scikit-learn>=1.3
+pillow>=9.5
+matplotlib>=3.7
+pandas>=2.0
