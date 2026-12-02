@@ -247,6 +247,8 @@ the full sweep serially in a few hours; any >=12GB CUDA GPU is sufficient
 }
 ```
 
+Code is released under the [MIT License](LICENSE).
+
 Contact: Changhyun Lee (dns05018@g.skku.edu). Datasets are not
 redistributed here; download MVTec-AD and VisA from their official sources and
 follow their licenses.
